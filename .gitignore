@@ -1,0 +1,9 @@
+node_modules
+dist
+# Echte Garmin-Daten und Zugangsdaten niemals committen
+garmin-sync/.env
+garmin-sync/.tokens
+garmin-sync/*.json
+*.local
+__pycache__/
+*.tsbuildinfo
